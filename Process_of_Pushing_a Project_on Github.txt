@@ -1,0 +1,37 @@
+How to upload a file on GitHub?
+Download Git for windows
+
+Then open Command Prompt:
+Step 1: git --version
+Step 2: git config --global user.name "minishamanjrekar" (here in the "" type your user name)
+Step 3: git config --global user.email "minishamanjrekar11@gmail.com" (here in the "" type your email)
+Step 4: In GitHub create a repository with a name with your folder name
+Step 5: In Command prompt type : cd /d "C:\Users\Admin\Documents\Sample" (here in the "" paste the path of the folder from File Explorer)
+Step 6: git init
+        You will get output as Initialized empty Git repository in C:/Users/Admin/Documents/Sample/.git/
+Step 7: git add .
+Step 8: git status (it should display the file which is there in the folder)
+        You will get output as On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Day3_Integer.py
+Step 9: git commit -m "Python programming files"
+output: [master (root-commit) 78015b6] Python programming files
+ 1 file changed, 17 insertions(+)
+ create mode 100644 Day3_Integer.py
+Step 10: git branch -M main
+Step 11: git remote add origin https://github.com/minishamanjrekar/Sample.git (paste the https link of your GitHub repository)
+Step 12: git push -u origin main
+Output: Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 416 bytes | 416.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/minishamanjrekar/Sample.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+Step 13: Now check in GitHub whether your file is displayed or not. if the file is displayed then you have successfully pushed your folder into the git repository.
